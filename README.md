@@ -1,17 +1,8 @@
 # flutter_application_1
 
-A new Flutter project.
+Projeto desenvolvido pela estudante Daniela matzenbacher sob orientação do Professor Vinícius Bortolini (SIAPE 1279203).
 
-## Getting Started
+## Pacpman feito em flutter
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Nesta versão do jogo Pac-Man, as partidas podem ser jogadas em dupla e contam com duas regras diferentes do original: a cada 7 fantasmas comidos o jogador ganha uma vida extra, e a cada 5.000 pontos conquistados recebe um poder que deixa os fantasmas comestíveis novamente.
+O arquivo imagens do projeto demonstra as imagens do jogo. 
